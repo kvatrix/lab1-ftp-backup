@@ -1,0 +1,6 @@
+.netrc
+*.netrc
+*.tar.gz
+*.part
+*.log
+.env

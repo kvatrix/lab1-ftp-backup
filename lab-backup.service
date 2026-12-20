@@ -1,0 +1,11 @@
+[Unit]
+Description=FTP backup of the lab directory
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=student
+ExecStart=/usr/local/bin/backup.sh /srv/lab/demo 192.168.77.0/29
+PrivateTmp=yes
+NoNewPrivileges=yes
